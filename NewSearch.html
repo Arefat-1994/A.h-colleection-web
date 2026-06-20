@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Search</title>
+</head>
+<body>
+  <i>
+    This is a bout the search method
+  </i>
+   <p id="A">World</p>
+  <p id="B">World</p>
+
+  <script>
+  var str="Visit Ethio programming Youtube channel";
+  var n1=str.search("Ethio");
+document.getElementById('A').innerHTML=n1;  
+  var str2="Visit Ethio programming Youtube channel";
+  var n2=str2.search(/Ethio/i);
+document.getElementById('B').innerHTML=n2;  
+  </script>
+</body>
+</html>

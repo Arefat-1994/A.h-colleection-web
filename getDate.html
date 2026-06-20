@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <i><b>
+    This is all about getDate method
+  </b>  </i>
+   <p id="A">World</p>
+    <p id="B">World</p>
+    <p id="C">World</p>
+     <p id="D">World</p>
+   <p id="E">World</p>
+    <p id="F">World</p>
+    
+  <script>
+  var d=new Date();
+  
+  document.getElementById('A').innerHTML=d.getTime();
+  var d1=new Date();
+  
+  document.getElementById('B').innerHTML=d1.getFullYear();
+  var d2=new Date();
+  
+  document.getElementById('C').innerHTML=d2.getMonth();
+  var d3=new Date();
+  
+  document.getElementById('D').innerHTML=d3.getHours();
+  var d4=new Date();
+  var months=["January","February","March","April","May","June",
+  "July","August","December"]
+  
+  document.getElementById('E').innerHTML=months[d4.getMonth()];
+  var d5=new Date();
+  var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturady"]
+  
+  document.getElementById('F').innerHTML=days[d5.getDay()];
+   </script>
+</body>
+</html>

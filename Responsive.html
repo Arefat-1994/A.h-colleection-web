@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width,
+    intial-scale=1.0">
+  <style>
+  *{
+    box-sizing:border-box;
+  }
+  #A{
+    background-color:cyan;
+    color:white;
+     border:4px;
+    float:top;
+  }
+  .col-6{
+    background-color:green;
+    color:red;
+  border:6px;
+     }
+  .col-3{
+    background-color:yellow;
+    color:white;
+     border:4px;
+   }
+  .col-2{
+    background-color:red;
+    color:blue;
+    border:4px;
+  }
+  [class*="col-"]{
+      padding:15px;
+      float:left;
+   }
+  .col-1{width:8.33%;}
+  .col-2{width:16.66%;}
+  .col-3{width:25%;}
+  .col-4{width:33.33%;}
+  .col-5{width:41.66%;}
+  .col-6{width:50%;}
+  .col-7{width:58.33%;}
+  .col-8{width:66.66%}
+  .col-10{width:83.33%;}
+  .col-11{width:91.66%;}
+  .col-12{width:100%;}
+   </style>
+  <title>Responsive</title>
+</head>
+<body>
+  <header id="A">
+    Ethiopia Today
+  </header>
+  <div><h1 class="col-6">List of our Country City's</h1>
+    <div class="col-3">
+    <p>Hawasa</p>
+      <p>Addis Abebe</p>
+      <p>Haramaya</p>   
+  </div>
+    
+    <div>
+      <ul class="col-2">
+        <li> Burayu</li>
+        <li>Adama</li>
+        <li> Welkite</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+  <style>
+  body{
+    background:radial-gradient(circle,green,yellow,red);
+  color:white;
+  }
+  </style>
+</head>
+<body>
+  <h1>
+    This is about <b>test</b> &nbsp and &nbsp <b>exec</b> methods in javascript.
+  </h1>
+  <h3>Test displays only <b>true or false.</b></h3>
+  <h4> Exec display the <b>Found  word.</b></h4>
+  <p id="A">This is the best time for education.</p>
+  <p id="B">World</p>
+  <p id="C">The life in ethiopia</p>
+  <p id="D">World</p>
+
+  <script>
+  text=document.getElementById('A').innerHTML;
+  document.getElementById('B').innerHTML=/e/.test(text);
+   text=document.getElementById('C').innerHTML;
+  document.getElementById('D').innerHTML=/e/.exec(text);
+  </script>
+  
+</body>
+</html>

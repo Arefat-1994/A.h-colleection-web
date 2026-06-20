@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Labels</title>
+</head>
+<body>
+  <strong>
+    This is all about Labels.
+  </strong>
+ <p id="A">World</p>
+  <script>
+  var cars=["BMW","FILAT","FORD","VOLVO","LADA","ISUZU","LamBegin"];
+  
+  var text=" ";
+  list:{
+    text +=cars[0]+"<br>";
+    text +=cars[1]+"<br>";
+    text +=cars[2]+"<br>";
+    break list;
+    text +=cars[3]+"<br>";
+    text +=cars[4]+"<br>";
+    text +=cars[5]+"<br>";
+    text +=cars[6]+"<br>";
+  }
+  document.getElementById('A').innerHTML=text;
+  
+  </script>
+  
+</body>
+</html>

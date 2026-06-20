@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+ This is all about SetDate
+  </h1>
+   <p id="A">World</p>
+    <p id="B">World</p>
+    <p id="C">World</p>
+     <p id="D">World</p>
+   <p id="E">World</p>
+    <p id="F">World</p>
+    <p id="G">World</p>
+     
+  <script>
+  
+  
+  var d=new Date();
+  d.setFullYear(2024);
+  document.getElementById('A').innerHTML=d;
+  var d1=new Date();
+  d1.setFullYear(2024,11,3);
+  document.getElementById('B').innerHTML=d1;
+  var d2=new Date();
+  d2.setMonth(1);
+  document.getElementById('C').innerHTML=d2;
+  var d3=new Date();
+  d.setDate(25);
+  document.getElementById('D').innerHTML=d3;
+  var d4=new Date();
+ // d4.setTime(12:45:35);
+  document.getElementById('E').innerHTML=d4;
+  var d5=new Date();
+  d5.setHours(21);
+  document.getElementById('F').innerHTML=d5;
+ var today,someday,text;
+  today=new Date();
+  someday=new Date();
+  someday.setFullYear(2030,0,14);
+  if(someday > today){
+    text="Today is before January 14,2100.";
+  }else{
+    text="Today is after January 14,2100.";
+  }
+  document.getElementById('G').innerHTML=text;
+  </script>
+</body>
+</html>

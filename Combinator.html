@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title> About Combinator</title>
+</head>
+<style>
+div > p{
+  background-color:white;
+  background-image:url('logo_html.png');
+  opacity:0.9;
+}
+p::first-letter{
+  color:red;
+  font-size:20px;
+}/*
+p::second-letter{
+  color:green;
+  font-size:20px;
+}
+p::thired-letter{
+  color:yellow;
+  font-size:20px;
+}
+p::fourth-letter{
+  color:red;
+  font-size:20px;
+}*/
+p::before{
+  content:"Arefat!!";
+}
+#Flo{
+  border-image-slice:9;
+  border-image-repeat:stretch;
+  border-image-repeat:round;
+  
+}
+</style>
+<body>
+  <div>
+    <p>This is all about today's lecture</p>
+      <p>This is all about this lecture</p>
+      <p>This is all about the last lecture</p>
+    
+  </div>
+  <paragragh>
+      <p>This is all about your assignment</p>
+      <p>This is all about Chemistry lecture</p>
+      <p>This is all about yesterday lecture</p>
+  </paragragh>
+  <img src="Flower Tree.jpg" alt="Flower" class="Flo">
+   
+</body>
+</html>

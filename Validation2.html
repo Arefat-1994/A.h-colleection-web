@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Validate</title>
+  <style>
+  body{
+    background:radial-gradient(circle,green,yellow,red);
+  }
+  
+  </style>
+</head>
+<body>
+  <h1>
+    This is about number validation b/n min and max value.
+  </h1>
+  <input id="id1" type="number" min="50" max="500" required>
+  <button onclick="myFunction()"> OK</button>
+  <p id="A">World</p>
+  <script>
+  function myFunction(){
+    var inpObj=document.getElementById('id1');
+    if(!inpObj.checkValidity()){
+      document.getElementById('A').innerHTML=inpObj.validationMessage;
+    }else{
+      document.getElementById('A').innerHTML="Input OK";
+    }
+  }
+  </script>
+</body>
+</html>

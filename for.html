@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <b>
+    This is about for loop.
+  </b>
+    <p id="A">World</p>
+  <script>
+  var i;
+ var cars=["BMW","VOLVO","SAAB","FORD","SUZUKI","FIAT","LADA"];
+ var text="";
+  for(i=0;i<cars.length;i++){
+    text += cars[i]+"<br>";
+  }
+    document.getElementById('A').innerHTML=text;
+  </script>
+</body>
+</html>

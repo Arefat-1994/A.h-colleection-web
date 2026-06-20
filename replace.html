@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>replacing</title>
+</head>
+<body>
+  <b>
+    This is all about replacing the word by the other words.
+  </b>
+  <button onclick="myFunction()">Click on here</button>
+  <p id="B"> Please visit Ethio programming Website</p>
+  
+  <script>
+/* var str="Visit Ethio programming Youtube channel";
+  var n1=str.search("Ethio");
+document.getElementById('B').innerHTML=n1; */ 
+  function myFunction(){
+    var str=document.getElementById('B').innerHTML;
+    var text=str.replace("Ethio","Amharic");
+    document.getElementById('B').innerHTML=text;
+  }
+  </script>
+  
+</body>
+</html>

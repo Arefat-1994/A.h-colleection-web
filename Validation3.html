@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Id validate</title>
+  <style>
+  body{
+    background:radial-gradient(circle,green,yellow,red);
+  }
+  }
+  </style>
+</head>
+<body>
+  <h1>
+    This is about number and character validation.
+  </h1>
+  <p></p>
+  <input id="numb">
+  <button type="button"onclick="myFunction()">
+    submit</button>
+  <p id="A"></p>
+  <script>
+  function myFunction(){
+    var x,text;
+    x=document.getElementById('A').value;
+    if(isNaN(x)||x<1||x>10){
+      text="Input not valid";
+    }else{
+      text="Input OK";
+  }
+      document.getElementById('numb').innerHTML=text;
+  }
+  </script>
+</body>
+</html>

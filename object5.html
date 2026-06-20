@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Object us Function
+  </h1>
+  <p id="E">World</p>
+    
+  <script>
+  var person={
+    firstName:"Arefat",
+    lastName:"Zeyne",
+    id:0160,
+    fullName:function(){
+      return this.firstName+"&nbsp"+this.lastName;
+    }
+  };
+  document.getElementById('E').innerHTML=person.fullName();
+  
+  </script>
+</body>
+</html>

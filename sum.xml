@@ -1,0 +1,8 @@
+import javax.swing.Joptionpane;
+public class Add{
+    public static void main(String[] args)
+    {
+        String firstNumber=Joptionpane.showInputDialog("Enter first integer");
+        String secondNumber=Joptionpane
+    }
+}

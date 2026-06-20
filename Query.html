@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width,intial-scale=1.0">
+  
+  <title>Query</title>
+</head>
+<style>
+  *{
+    
+    box-sizing:border-box;
+  }
+  .header{
+    border:1px solid red;
+    padding:15px;
+    background-color:yellow;
+  }
+  [clas*="col-"]{
+    float:left;
+    padding:15px;
+    border:1px solid red;
+    
+  }
+  .col-1{width:8.33%;}
+  .col-2{width:16.66%;}
+  .col-3{width:25%;}
+  .col-4{width:33.33%;}
+  .col-5{width:41.66%;}
+  .col-6{width:50%;}
+  .col-7{width:58.33%;}
+  .col-8{width:66.66%}
+  .col-10{width:83.33%;}
+  .col-11{width:91.66%;}
+  .col-12{width:100%;}
+  .col-3{
+    background-color:red;
+    float:center;
+     color:white;
+  }
+  .col-6{
+    background-color:lightgrey;
+    color:green;
+    float:left;
+  }
+  
+   .col-2{
+    background-color:blue;
+    color:white;
+     float:right;
+  } 
+ .Row{
+    background-color:green;
+    color:red;
+   float:bottom;
+  }
+.End{
+  background-color:indigo;
+  color:white;
+}
+[class*="col-"]{
+  width:100%;
+}
+@Media only screen and (min-width 60px){
+  background-color:red;
+}
+
+</style>
+<body>
+  <h1 class="header">
+    Meida Query
+  </h1>
+  <div>
+    <ul style="list-style-type:none">  
+      <div class="col-3">programs
+      <li>C#</li>
+       <li>C++</li>
+       <li>java</li>
+      <li>HTML</li>
+       <li>CSS</li>
+      <li>Javascript</li>
+     <li>PHP</div></li>
+      </div>
+    </ul>
+    <ol style="list-style-type:none">
+      <div class="col-6">subject's
+       <li>programming</li>
+       <li>Java</li>
+       <li>Web</li>
+       <li>Numerical</li>
+       <li>Database</li> 
+      <li>Data Communication</li>
+      </div>
+    </ol>
+    <ul style="list-style-type:none">
+       <div class="col-2">Theories
+       <li>Linear</li>
+       <li>Discrete</li>
+       <li>Global</li>
+       <li>Inclusive</li>
+       <li>Software Enginering</li> 
+      <li>History</li>
+      </div>
+    </ul>
+    <ol style="list-style-type:none">
+       <div class="col-1">Lab
+       <li>C++</li>
+       <li>Java</li>
+       <li>Web</li>
+       <li>Advanced Java</li>
+       <li>Database</li> 
+      <li>Data Communication</li>
+      </div>
+    </ol>
+    <footer>
+      <ul style="list-style-type:none">
+     <div class="End">pre-requsties
+       <li>java</li>
+       <li>Numerical</li>
+       <li>Web</li>
+       <li>Advanced Database</li>
+       <li>Advanced java</li> 
+      <li>Opreting System</li>
+      </div>
+      </ul>
+    </footer>
+  </div>
+</body>
+<button type="button" onclick="document.getElementById('first').innerHTML=Date()">Click me </button>
+<p id="first"> Show me time</p>
+</html>

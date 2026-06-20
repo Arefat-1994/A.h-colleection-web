@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h4><b>
+    This is all about Random and getMethod.
+ </b> </h4>
+  <p id="E">World</p>
+    <p id="F">World</p>
+    <p id="G">World</p>
+     <p id="H">World</p>
+    <p id="A">World</p>
+    <p id="B">World</p>
+    <p id="C">World</p>
+     <p id="D">World</p>
+  <script>
+  document.getElementById('E').innerHTML=Math.floor(Math.random()*10);
+   document.getElementById('F').innerHTML=Math.floor(Math.random()*101);
+   document.getElementById('G').innerHTML=Math.floor(Math.random()*100)+1;
+   document.getElementById('H').innerHTML=Math.floor(Math.random()*1000);
+   document.getElementById('A').innerHTML=Math.floor(Math.random()*1000)+1;
+   document.getElementById('B').innerHTML=Math.floor(Math.random()*10);
+   document.getElementById('C').innerHTML=getRndInteger(5,9);
+  document.getElementById('D').innerHTML=getRndInteger1(8,10);
+  function getRndInteger(min,max){
+    return Math.floor(Math.random()*(max-min))+min;
+  }
+  function getRndInteger1(min,max){
+    return Math.floor(Math.random()*(max-min+1))+min;
+  }
+  
+  </script>
+</body>
+</html>
